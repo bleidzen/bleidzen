@@ -29,6 +29,9 @@ I run the tech side of a small Swedish hardware studio. That means taking an ide
 
 If this profile were a Culture ship, it would be the GCU *It Worked On The Breadboard*.
 
-**Ping me about** embedded C, odd radios, or hardware that has no business existing: [open an issue](https://github.com/bleidzen/bleidzen/issues/new).
 
-<sub>No magic smoke was released in the making of this README.</sub>
+
+
+
+**Ping me about** embedded C, odd radios, or hardware that has no business existing: [open an issue](https://github.com/bleidzen/bleidzen/issues/new).
+<sub>No magic smoke was released in the making of this README. Actual issues go <a href="https://github.com/bleidzen/bleidzen/issues/new">here</a>.</sub>
