@@ -34,4 +34,3 @@ If this profile were a Culture ship, it would be the GCU *It Worked On The Bread
 
 **Ping me about** embedded C, odd radios, or hardware that has no business existing: [open an issue](https://www.youtube.com/watch?v=dQw4w9WgXcQ).
 
-<sub>No magic smoke was released in the making of this README. Actual issues go <a href="https://github.com/bleidzen/bleidzen/issues/new">here</a>.</sub>
